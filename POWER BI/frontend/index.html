@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Plataforma BI Biblioteca
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="styles.css"
+    >
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>
+            Plataforma Integral de Analítica Universitaria con BI, Big Data e IA Ética para la mejora de la Analítica de Uso de Biblioteca
+        </h1>
+
+        <p class="subtitulo">
+            Arquitectura End-to-End: Desde la captura de datos hasta la analítica predictiva y visualización ejecutiva
+        </p>
+
+    </header>
+
+    <!-- =========================
+         NAVEGACIÓN
+    ========================== -->
+    <nav>
+
+        <button
+            id="btn1"
+            onclick="mostrarPaso(1)"
+        >
+            1. Carga
+        </button>
+
+        <button
+            id="btn2"
+            disabled
+            onclick="mostrarPaso(2)"
+        >
+            2. Validación
+        </button>
+
+        <button
+            id="btn3"
+            disabled
+            onclick="mostrarPaso(3)"
+        >
+            3. ETL
+        </button>
+
+        <button
+            id="btn4"
+            disabled
+            onclick="mostrarPaso(4)"
+        >
+            4. DW
+        </button>
+
+        <button
+            id="btn5"
+            disabled
+            onclick="mostrarPaso(5)"
+        >
+            5. IA
+        </button>
+
+        <button
+            id="btn6"
+            disabled
+            onclick="mostrarPaso(6)"
+        >
+            6. KPIs
+        </button>
+
+        <button
+            id="btn7"
+            disabled
+            onclick="mostrarPaso(7)"
+        >
+            7. Power BI
+        </button>
+
+    </nav>
+
+    <!-- =========================
+         PASO 1
+    ========================== -->
+    <section
+        id="paso1"
+        class="paso"
+    >
+
+        <h2>
+            1. Carga de Datos
+        </h2>
+
+        <div class="upload-container">
+
+            <div class="upload-box">
+
+                <label>
+                    Seleccionar archivos CSV
+                </label>
+
+                <input
+                    type="file"
+                    id="archivos"
+                    multiple
+                    accept=".csv"
+                >
+
+                <p>
+                    Puedes cargar:
+                    Libros,
+                    Categorias,
+                    Facultades,
+                    Carreras,
+                    Recursos,
+                    etc.
+                </p>
+
+            </div>
+
+        </div>
+
+        <button
+            type="button"
+            onclick="procesarDatos(event)"
+            class="procesar-btn"
+        >
+            Procesar Datos
+        </button>
+
+        <div id="estadoCarga"></div>
+
+    </section>
+
+    <!-- =========================
+         PASO 2
+    ========================== -->
+    <section
+        id="paso2"
+        class="paso oculto"
+    >
+
+        <h2>
+            2. Validación de Datos
+        </h2>
+
+        <div class="card">
+
+            <h3>
+                Archivos Detectados
+            </h3>
+
+            <div id="validacionContenido">
+
+                <p>
+                    Aún no se han procesado archivos.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         PASO 3
+    ========================== -->
+    <section
+        id="paso3"
+        class="paso oculto"
+    >
+
+        <h2>
+            3. Proceso ETL
+        </h2>
+
+        <div id="etlResultado">
+
+            <div class="card etl">
+
+                Esperando procesamiento...
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         PASO 4
+    ========================== -->
+    <section
+        id="paso4"
+        class="paso oculto"
+    >
+
+        <h2>
+            4. Modelo Copo de Nieve
+        </h2>
+
+        <div
+            id="dwContenido"
+            class="modelo"
+        >
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         PASO 5
+    ========================== -->
+    <section
+        id="paso5"
+        class="paso oculto"
+    >
+
+        <h2>
+            5. Analítica Predictiva
+        </h2>
+
+        <div
+            id="prediccionContenido"
+            class="prediccion"
+        >
+
+            Esperando predicción...
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         PASO 6
+    ========================== -->
+    <section
+        id="paso6"
+        class="paso oculto"
+    >
+
+        <h2>
+            6. KPIs
+        </h2>
+
+        <div
+            id="kpiContenido"
+            class="kpis"
+        >
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         PASO 7
+    ========================== -->
+    <section
+        id="paso7"
+        class="paso oculto"
+    >
+
+        <h2>
+            7. Dashboard Power BI
+        </h2>
+
+        <div class="card">
+
+            <h3>
+                Integración Power BI
+            </h3>
+
+            <p>
+                ✔ Datos preparados para SQL Server
+            </p>
+
+            <p>
+                ✔ Modelo dimensional generado
+            </p>
+
+            <p>
+                ✔ KPIs listos para dashboard
+            </p>
+
+            <button
+                class="powerbi-btn"
+                onclick="ejecutarLanzamientoBI()"
+            >
+
+                Abrir Dashboard
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+﻿id_libro;titulo;autor;id_categoria
+501;Introducción a los Algoritmos;Thomas Cormen;10
+502;Patrones de Diseño;Erich Gamma;10
+503;Cálculo de una Variable;James Stewart;20
+504;Álgebra Lineal;Gilbert Strang;20
+505;Don Quijote de la Mancha;Miguel de Cervantes;30
+506;Cien años de soledad;Gabriel García Márquez;30
+507;Anatomía de Gray;Susan Standring;40
+508;Fisiología Médica;Guyton & Hall;40
+509;Principios de Economía;N. Gregory Mankiw;50
+510;Finanzas Corporativas;Stephen Ross;50
